@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------------------
+# COLMAP native binary (~300 MB) — install separately, never commit.
+# ---------------------------------------------------------------------------
+COLMAP/
+
+# ---------------------------------------------------------------------------
+# Backend runtime data (generated per job — not source code)
+# ---------------------------------------------------------------------------
+backend/uploads/
+backend/processed/
+backend/packages/
+backend/results/
+backend/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+backend/.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (only if tooling is added later)
+node_modules/
+
+# Personal working notes (not part of the project)
+instructions.txt
