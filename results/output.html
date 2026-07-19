@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reconstruction Result — NeRFStudio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #f7f8fc;
+        --surface: #ffffff;
+        --border: #e2e8f5;
+        --blue-500: #3b82f6;
+        --blue-600: #2563eb;
+        --green-500: #22c55e;
+        --text-primary: #020617;
+        --text-muted: #475569;
+        --font-main: "Sora", sans-serif;
+        --font-mono: "DM Mono", monospace;
+      }
+
+      body {
+        font-family: var(--font-main);
+        background: var(--bg);
+        color: var(--text-primary);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .card {
+        background: var(--surface);
+        max-width: 560px;
+        width: 100%;
+        padding: 40px 36px;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        box-shadow:
+          0 4px 16px rgba(15, 23, 42, 0.08),
+          0 2px 6px rgba(15, 23, 42, 0.05);
+        text-align: center;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        color: var(--green-500);
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        padding: 6px 12px;
+        border-radius: 999px;
+        margin-bottom: 20px;
+      }
+
+      .badge span {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--green-500);
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      p.lead {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 28px;
+      }
+
+      .btn {
+        display: inline-block;
+        font-family: var(--font-main);
+        font-weight: 500;
+        font-size: 0.95rem;
+        color: #ffffff;
+        background: var(--blue-600);
+        padding: 12px 26px;
+        border-radius: 12px;
+        text-decoration: none;
+        transition: background 0.15s ease;
+      }
+
+      .btn:hover {
+        background: var(--blue-500);
+      }
+
+      .meta {
+        margin-top: 26px;
+        font-family: var(--font-mono);
+        font-size: 0.7rem;
+        color: var(--text-muted);
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge"><span></span>Reconstruction complete</div>
+      <h1>Your 3D Result Is Ready</h1>
+      <p class="lead">
+        The capture set was processed through the NeRF pipeline — frames were
+        extracted, camera poses recovered via Structure-from-Motion, and a
+        training-ready package generated.
+      </p>
+      <a class="btn" href="#">Open 3D Output</a>
+      <p class="meta">NeRFStudio · AI-Based 3D Reconstruction</p>
+    </div>
+  </body>
+</html>
